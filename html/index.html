@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phonebook</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>My Phonebook</h1>
+
+        <!-- form for adding and updating a contact -->
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Name">
+            <input type="tel" id="phone" placeholder="Phone number">
+            <button type="submit" id="saveBtn">Add Contact</button>
+            <button type="button" id="cancelBtn" class="grey" hidden>Cancel</button>
+        </form>
+
+        <p id="message"></p>
+
+        <input type="search" id="search" placeholder="Search by name or phone number">
+
+        <ul id="contactList"></ul>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
